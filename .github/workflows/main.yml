@@ -26,13 +26,11 @@ jobs:
 
       - name: Install pnpm and dependencies
         run: |
-          export SHELL="/bin/bash"
-          curl -fsSL https://get.pnpm.io/install.sh | sh -
-          echo "$HOME/.local/share/pnpm" >> $GITHUB_PATH
-          ~/.local/share/pnpm/pnpm i
+          sudo npm install -g pnpm@9
+          pnpm i
 
       - name: updatefrontendlib
-        run: ~/.local/share/pnpm/pnpm update @decky/ui --latest
+        run: pnpm update @decky/ui --latest
 
       # == Build ==
       - name: cli-build
