@@ -2,8 +2,6 @@ import {
   ButtonItem,
   PanelSection,
   PanelSectionRow,
-  Navigation,
-  staticClasses
 } from "@decky/ui";
 import {
   addEventListener,
@@ -98,9 +96,9 @@ export default definePlugin(() => {
 
   return {
     // The name shown in various decky menus
-    name: "Test Plugin",
+    name: "Decky Jisho",
     // The element displayed at the top of your plugin's menu
-    titleView: <div className={staticClasses.Title}>Decky Example Plugin</div>,
+    titleView: <>"Decky Jisho"</>,
     // The content of your plugin's menu
     content: <Content />,
     // The icon displayed in the plugin list
