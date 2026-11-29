@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/IktaS/decky-jisho.git"
+    "url": "git+https://github.com/IktaS/deck-jisho.git"
   },
   "keywords": [
     "decky",
@@ -21,9 +21,9 @@
   "author": "IktaS <imamrafiia@gmail.com>",
   "license": "BSD-3-Clause",
   "bugs": {
-    "url": "https://github.com/IktaS/decky-jisho/issues"
+    "url": "https://github.com/IktaS/deck-jisho/issues"
   },
-  "homepage": "https://github.com/IktaS/decky-jisho#readme",
+  "homepage": "https://github.com/IktaS/deck-jisho#readme",
   "devDependencies": {
     "@decky/rollup": "^1.0.1",
     "@decky/ui": "^4.9.2",
